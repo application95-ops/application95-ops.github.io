@@ -1,9 +1,19 @@
 
-[{
+[
+      {
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.application95_ops.twa",
         "sha256_cert_fingerprints": ["01:74:CF:BA:60:68:61:55:BF:EC:AD:86:20:5D:A2:DD:C3:D8:59:34:AC:D9:9C:8A:BC:12:A7:C7:87:2B:D4:62"]
       }
-    }]
+    },
+    {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.application95ops.goneertene",
+        "sha256_cert_fingerprints": ["1D:53:62:77:7B:DD:3D:38:29:5D:44:B7:0B:60:2C:73:2D:4D:9A:76:C0:DC:93:48:7B:B5:82:FC:E8:B3:EE:67"]
+      }
+    }  
+]
