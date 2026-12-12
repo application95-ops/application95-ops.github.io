@@ -10,13 +10,15 @@
     }
   },
   {
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.application95ops.rt4rw5",
-        "sha256_cert_fingerprints": ["96:E6:52:68:34:E9:78:9C:E8:4B:C4:7B:DE:DE:E0:06:2A:7A:F9:67:06:39:13:D5:81:78:27:3F:39:54:67:22"]
-      }
-    },
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.application95ops.rt4rw5",
+      "sha256_cert_fingerprints": [
+        "C5:3B:D6:3C:35:F3:4A:D0:E6:BB:C9:63:76:7F:4F:08:15:A4:8A:64:F7:FD:28:FE:02:77:A0:DA:FF:1F:1D:EB"
+      ]
+    }
+  },
   {
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
