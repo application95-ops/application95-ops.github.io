@@ -10,6 +10,14 @@
     }
   },
   {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.application95ops.rt4rw5",
+        "sha256_cert_fingerprints": ["15:CA:40:6E:6F:F0:9A:4A:2E:56:A4:11:B7:C7:C1:E2:3A:5B:99:C4:F4:5D:39:BE:79:0F:BB:65:4C:8A:52:D9"]
+      }
+    },
+  {
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
