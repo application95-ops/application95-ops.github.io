@@ -20,13 +20,11 @@
     }
   },
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.application95ops.goneertene",
-      "sha256_cert_fingerprints": [
-        "1D:53:62:77:7B:DD:3D:38:29:5D:44:B7:0B:60:2C:73:2D:4D:9A:76:C0:DC:93:48:7B:B5:82:FC:E8:B3:EE:67"
-      ]
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.application95ops.goneertene",
+        "sha256_cert_fingerprints": ["C7:DF:10:E4:1C:43:1B:7C:E4:25:93:A5:EA:58:76:85:2D:EB:5E:00:54:39:46:5F:84:D1:34:CF:EC:12:D6:46"]
+      }
     }
-  }
 ]
