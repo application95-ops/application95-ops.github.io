@@ -22,7 +22,7 @@
       "target": {
         "namespace": "android_app",
         "package_name": "com.application95ops.goneertene",
-        "sha256_cert_fingerprints": ["C7:DF:10:E4:1C:43:1B:7C:E4:25:93:A5:EA:58:76:85:2D:EB:5E:00:54:39:46:5F:84:D1:34:CF:EC:12:D6:46"]
+        "sha256_cert_fingerprints": ["5C:60:09:E3:FD:68:84:D1:DF:BD:01:C6:BC:7E:80:42:5F:E0:7B:58:56:21:1C:69:AA:8B:0E:DA:F1:F2:F7:5B"]
       }
     }
 ]
