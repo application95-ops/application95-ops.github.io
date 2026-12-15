@@ -24,5 +24,13 @@
         "package_name": "com.application95ops.goneertene",
         "sha256_cert_fingerprints": ["5C:60:09:E3:FD:68:84:D1:DF:BD:01:C6:BC:7E:80:42:5F:E0:7B:58:56:21:1C:69:AA:8B:0E:DA:F1:F2:F7:5B"]
       }
+    },
+  {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.application95ops.aksaaccurate",
+        "sha256_cert_fingerprints": ["3E:14:13:C2:9B:E3:6C:47:E5:DC:F1:86:D7:2E:C4:10:12:E4:8A:6B:82:AE:5D:68:32:DB:0A:86:9A:89:5E:99"]
+      }
     }
 ]
