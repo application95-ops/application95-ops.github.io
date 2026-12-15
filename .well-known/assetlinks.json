@@ -30,7 +30,7 @@
       "target": {
         "namespace": "android_app",
         "package_name": "com.application95ops.aksaaccurate",
-        "sha256_cert_fingerprints": ["3E:14:13:C2:9B:E3:6C:47:E5:DC:F1:86:D7:2E:C4:10:12:E4:8A:6B:82:AE:5D:68:32:DB:0A:86:9A:89:5E:99"]
+        "sha256_cert_fingerprints": ["29:F6:8F:17:76:86:11:25:AB:6F:45:5B:C3:E6:AA:6C:FD:F3:5D:C5:9C:B6:76:51:ED:46:AC:A3:F0:59:23:FC"]
       }
     }
 ]
